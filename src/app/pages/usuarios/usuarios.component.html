@@ -1,0 +1,16 @@
+<div *ngIf="cargando">
+  <p>Cargando...</p>
+</div>
+
+<div *ngIf="!cargando">
+  <h2>Lista de Usuarios</h2>
+  <ul class ="list-group">
+    <li *ngFor="let usuario of usuarios" class="list-group-item">
+      <h3>{{ usuario.name }}</h3>
+      <p>
+        {{ usuario.email }}
+      </p>
+
+    </li>
+  </ul>
+</div>

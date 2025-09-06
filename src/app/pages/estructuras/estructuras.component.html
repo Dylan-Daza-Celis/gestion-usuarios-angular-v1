@@ -1,0 +1,31 @@
+<div class="container mt-4">
+  <h2>Ejemplos de Directivas</h2>
+
+
+   <h3>Ejemplo de NgIf</h3>
+  <div *ngIf= "getMostrar()" class="alert alert-success">
+    Este mensaje se muestra porque la condición es verdadera (ngIf).
+  </div>
+  <div>
+    <button (click)="activarMostrar()" type="button" class="btn btn-primary btn-sm me-2">Mostrar</button>
+    <button (click)="desactivarMostrar()" type="button" class="btn btn-secondary btn-sm">Ocultar</button>
+  </div>
+
+  <h3>Lista generada con ngFor:</h3>
+  <ul>
+    <li *ngFor="let item of ['Dylan', 'Diego', 'Victor']">{{ item }}</li>
+  </ul>
+
+  <h3>Ejemplo de ngSwitch:</h3>
+  <div [ngSwitch]="getOpcionSeleccionada() " class="mb-2">
+    <p *ngSwitchCase="'Angular'">Has seleccionado Angular</p>
+    <p *ngSwitchCase="'React'">Has seleccionado React</p>
+    <p *ngSwitchDefault>Opción no reconocida</p>
+  </div>
+  <div>
+    <button (click)="seleccionarOpcion('Angular')" type="button" class="btn btn-primary btn-sm me-2">Angular</button>
+    <button (click)="seleccionarOpcion('React')" type="button"   class="btn btn-secondary btn-sm me-2">React</button>
+    <button (click)="seleccionarOpcion('Otro')" type="button"    class="btn btn-primary btn-sm">Otro</button>
+</div>
+
+<p></p>
